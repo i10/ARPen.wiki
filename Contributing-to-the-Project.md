@@ -1,0 +1,1 @@
+If you want to contribute to the project, then you can fork the project, make changes, and push your changes as a pull request to the 'develop' branch. We will review your changes and suggest modifications or merge it. For details about the workflow, see https://akrabat.com/the-beginners-guide-to-contributing-to-a-github-project/.
