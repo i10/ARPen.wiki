@@ -5,4 +5,3 @@
 * Instructions
   * [Building ARPen](https://github.com/i10/ARPen/wiki/How-to-Build-ARPen%3F)
   * [Writing Plugins](https://github.com/i10/ARPen/wiki/How-to-Write-Plugins%3F)
-  * [Developing for the ARPen iOS App](https://i10.github.io/ARPen/)
