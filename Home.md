@@ -3,5 +3,5 @@
   * [What is ARPen](https://github.com/i10/ARPen/wiki/What-is-ARPen%3F)
   * [Contributing to the Project](https://github.com/i10/ARPen/wiki/Contributing-to-the-Project)
 * Instructions
-  * [Building ARPen](https://github.com/i10/ARPen/wiki/How-to-Build-ARPen%3F)
+  * [For Makers: Building ARPen](https://github.com/i10/ARPen/wiki/How-to-Build-ARPen%3F)
   * [Writing Plugins](https://github.com/i10/ARPen/wiki/How-to-Write-Plugins%3F)
